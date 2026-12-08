@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+Backup/
+UpgradeLog*.htm
+_UpgradeReport_Files/
+.DS_Store
